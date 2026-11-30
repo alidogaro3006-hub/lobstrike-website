@@ -294,3 +294,136 @@ img { max-width: 100%; height: auto; display: block; }
 
 .footer-links a { color: #dbe6f5; text-decoration: none; }
 .footer-links a:hover { text-decoration: underline; }
+
+/* Page hero (legal / support pages): same sky look as the home page, shorter */
+.page-hero { padding-bottom: 50px; }
+.page-hero-content { max-width: 760px; margin: 24px auto 0; }
+.page-hero h1 { font-size: clamp(2.6rem, 8vw, 4.2rem); }
+.page-hero .tagline { margin: 14px 0 0; }
+.hero-updated {
+    display: inline-block;
+    margin: 18px 0 0;
+    padding: 6px 16px;
+    border-radius: 999px;
+    background: rgba(19, 41, 75, 0.35);
+    font-size: 0.95rem;
+}
+
+.legal-wrap { padding: 0 20px 70px; }
+
+.page .legal {
+    max-width: 860px;
+    margin: -30px auto 0;
+    padding: 36px 44px 44px;
+    background: #fff;
+    border-radius: 22px;
+    border-top: 8px solid var(--orange);
+    box-shadow: 0 14px 40px rgba(19, 41, 75, 0.14);
+    position: relative;
+}
+
+.page .legal-wide {
+    max-width: 1100px;
+    background: transparent;
+    border-top: 0;
+    box-shadow: none;
+    padding: 0;
+}
+
+.page .legal h2 {
+    font-size: 1.55rem;
+    color: var(--navy);
+    margin: 34px 0 10px;
+    padding-left: 14px;
+    border-left: 6px solid var(--grass);
+}
+
+.page .legal h2:first-of-type { margin-top: 6px; }
+
+/* Support */
+.page .contact-box {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    flex-wrap: wrap;
+    background: var(--navy);
+    color: #fff;
+    border-radius: 22px;
+    padding: 28px 32px;
+    border-top: 8px solid var(--orange);
+    box-shadow: 0 14px 40px rgba(19, 41, 75, 0.25);
+}
+
+.page .contact-box img { border-radius: 20px; }
+.page .contact-box > div { flex: 1 1 300px; }
+.page .contact-box h2 { color: #ffd23f; border: 0; padding: 0; margin: 0 0 6px; font-size: 2rem; }
+.page .contact-box p { margin: 0; opacity: 0.9; }
+.page .contact-box .btn { font-size: 1.2rem; }
+
+.page .legal .section-title {
+    text-align: center;
+    border: 0;
+    padding: 0;
+    color: var(--sky-dark);
+    font-size: clamp(1.8rem, 4.5vw, 2.4rem);
+    margin: 56px 0 26px;
+}
+
+.faq {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.faq-card h3 { font-size: 1.35rem; }
+
+.note-box {
+    margin-top: 30px;
+    background: #e4f4dc;
+    border: 2px solid var(--grass);
+    border-radius: 16px;
+    padding: 16px 22px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 16px;
+    justify-content: center;
+}
+
+.note-box a { color: var(--sky-dark); font-weight: 600; }
+
+/* Delete data */
+.options {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 18px;
+}
+
+.option {
+    background: #f3f7fc;
+    border: 2px solid #d6e3f3;
+    border-radius: 18px;
+    padding: 20px 22px;
+}
+
+.option h3 { font-family: "Lilita One", system-ui, sans-serif; font-weight: 400; color: var(--navy); font-size: 1.4rem; margin: 10px 0 8px; }
+.option p { margin: 8px 0 0; }
+
+.badge {
+    display: inline-block;
+    background: var(--orange);
+    color: #fff;
+    font-family: "Lilita One", system-ui, sans-serif;
+    padding: 3px 12px;
+    border-radius: 999px;
+    font-size: 0.95rem;
+}
+
+.steps { margin: 0; padding-left: 22px; }
+.steps li { margin-bottom: 6px; }
+
+@media (max-width: 640px) {
+    .page .legal { padding: 26px 20px 30px; }
+    .page .contact-box { padding: 22px; }
+}
+
+.page .legal a.btn { color: #fff; text-decoration: none; }
