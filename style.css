@@ -427,3 +427,12 @@ img { max-width: 100%; height: auto; display: block; }
 }
 
 .page .legal a.btn { color: #fff; text-decoration: none; }
+
+.alert-box {
+    margin: 22px 0 8px;
+    background: #fff1e0;
+    border: 2px solid var(--orange);
+    border-left-width: 8px;
+    border-radius: 14px;
+    padding: 16px 20px;
+}
